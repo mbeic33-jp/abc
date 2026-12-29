@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">MTZ Analyzer</string>
+    <string name="app_subtitle">تحلیلگر حرفه‌ای نمودار و هندسه</string>
+    <string name="nav_home">پروژه‌ها</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="action_new_project">پروژه جدید</string>
+    <string name="action_auto_analyze">تحلیل خودکار تصویر</string>
+    <string name="action_lock">قفل کالیبراسیون</string>
+    <string name="action_unlock">باز کردن قفل</string>
+    <string name="action_reset_view">بازگشت به نمای اولیه</string>
+    <string name="action_import_gallery">انتخاب از گالری</string>
+    <string name="action_import_camera">گرفتن عکس با دوربین</string>
+    <string name="action_export_png">خروجی تصویر باکیفیت</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_undo">واگرد</string>
+    <string name="action_redo">ازنو</string>
+    <string name="action_delete_all_points">حذف تمام نقاط</string>
+    <string name="action_approve">تأیید</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_save">ذخیره</string>
+    <string name="wick_rule_notice">قانون تحلیلی: تحلیل برخوردها منحصراً روی سایه (شدو) کندل‌ها انجام می‌شود و بدنه کندل‌ها هرگز لحاظ نمی‌گردد.</string>
+    <string name="lock_required_hint">برای فعال‌سازی تحلیل خودکار، ابتدا تصویر را کالیبره و قفل کنید.</string>
+    <string name="camera_permission_denied">مجوز دوربین داده نشد. می‌توانید تصویر را از گالری انتخاب کنید.</string>
+    <string name="empty_projects_title">هنوز پروژه‌ای ثبت نشده است</string>
+    <string name="empty_projects_body">برای شروع تحلیل نمودار، هندسه بیضی و دایره، سایه کندل‌ها و پیش‌بینی مسیر یک پروژه جدید بسازید.</string>
+    <string name="export_success">تصویر تحلیلی با کیفیت بالا ذخیره شد.</string>
+    <string name="export_error">خطا در ذخیره یا تولید خروجی تصویر.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MTZ Analyzer",
+  "description": "تحلیلگر حرفه‌ای نمودار، هندسه دایره و بیضی، تشخیص منحنی، سایه کندل، برخوردها و پیش‌بینی مسیر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
